@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrasi - Portal RT/RW</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h2>Buat Akun Baru</h2>
+      <p class="auth-subtitle">Isi data Anda untuk mendaftar</p>
+
+      <form id="registerForm" class="auth-form">
+        <input type="text" id="regName" placeholder="Nama Lengkap" required>
+        <input type="text" id="regUsername" placeholder="Username" required>
+        <input type="password" id="regPassword" placeholder="Password" required>
+        <select id="regRole" required>
+          <option value="warga">Warga</option>
+          <option value="admin">Admin</option>
+        </select>
+        <button type="submit" class="btn-primary full">Daftar</button>
+      </form>
+
+      <p class="auth-footer">Sudah punya akun?  
+        <a href="login.html" class="link">Login di sini</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

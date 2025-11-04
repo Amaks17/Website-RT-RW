@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Warga - RT/RW</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🏡 RT 05 / RW 12</div>
+    <nav class="nav-links">
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <section class="dashboard">
+    <h2>Halo, <span id="userName"></span> 👋</h2>
+    <p>Berikut pengumuman dan kegiatan terbaru dari RT Anda.</p>
+
+    <div class="card">
+      <h3>📢 Pengumuman Terbaru</h3>
+      <ul id="userAnnouncements"></ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Portal RT/RW | Warga Dashboard</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

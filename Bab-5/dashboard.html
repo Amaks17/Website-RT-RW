@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin - Portal RT/RW</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>🏡 RT/RW</h2>
+      <p>Admin Panel</p>
+    </div>
+    <nav>
+      <a href="#" class="active">📋 Pengumuman</a>
+      <a href="#">👨‍👩‍👧‍👦 Data Warga</a>
+      <a href="#">💰 Iuran</a>
+      <a href="#">📅 Kegiatan</a>
+      <a href="index.html">↩ Kembali ke Beranda</a>
+      <a href="#" onclick="logout()">🚪 Logout</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <h1>Selamat Datang, Admin!</h1>
+      <p>Kelola informasi dan aktivitas RT/RW Anda dengan mudah.</p>
+    </header>
+
+    <section class="cards-container">
+      <div class="card">
+        <h3>Jumlah Warga</h3>
+        <p><strong>120</strong> Orang</p>
+      </div>
+      <div class="card">
+        <h3>Total Iuran</h3>
+        <p><strong>Rp 3.500.000</strong></p>
+      </div>
+      <div class="card">
+        <h3>Kegiatan Aktif</h3>
+        <p><strong>5</strong> Agenda</p>
+      </div>
+      <div class="card">
+        <h3>Pengumuman</h3>
+        <p><strong>3</strong> Baru</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

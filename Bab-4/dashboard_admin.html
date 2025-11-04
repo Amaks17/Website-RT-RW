@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin - RT/RW</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🏡 RT 05 / RW 12 (Admin)</div>
+    <nav class="nav-links">
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <section class="dashboard">
+    <h2>Selamat Datang, <span id="adminName"></span></h2>
+    <p>Kelola data warga, pengumuman, dan kegiatan RT Anda.</p>
+
+    <div class="admin-grid">
+      <div class="card">
+        <h3>📢 Tambah Pengumuman</h3>
+        <form id="announceForm">
+          <input type="text" id="announceTitle" placeholder="Judul Pengumuman" required>
+          <textarea id="announceDesc" placeholder="Isi Pengumuman" required></textarea>
+          <button type="submit" class="btn-primary">Tambah</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>📋 Daftar Pengumuman</h3>
+        <ul id="announceList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Portal RT/RW | Admin Dashboard</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

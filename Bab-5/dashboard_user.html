@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Warga - Portal RT/RW</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>🏡 RT/RW</h2>
+      <p>Warga Portal</p>
+    </div>
+    <nav>
+      <a href="#" class="active">📢 Pengumuman</a>
+      <a href="#">💰 Iuran Saya</a>
+      <a href="#">📅 Kegiatan RT</a>
+      <a href="#">📞 Kontak Pengurus</a>
+      <a href="index.html">↩ Kembali ke Beranda</a>
+      <a href="#" onclick="logout()">🚪 Logout</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard-main">
+    <header class="dashboard-header">
+      <h1>Selamat Datang, Warga!</h1>
+      <p>Akses informasi terbaru dari RT/RW Anda di sini.</p>
+    </header>
+
+    <section class="cards-container">
+      <div class="card">
+        <h3>Pengumuman Terbaru</h3>
+        <p>Kerja bakti akan dilaksanakan Minggu, 3 November 2025 pukul 07.00.</p>
+      </div>
+      <div class="card">
+        <h3>Status Iuran</h3>
+        <p>Oktober 2025: <strong>Sudah Lunas ✅</strong></p>
+      </div>
+      <div class="card">
+        <h3>Kegiatan RT</h3>
+        <p>Senam pagi setiap Sabtu di lapangan RW 03.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
